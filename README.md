@@ -216,6 +216,6 @@ Projet développé pour l'Agence Urbaine. Tous droits réservés.
 ---
 
 **Système de Gestion d'Interventions v1.0**  
-*Développé avec ❤️ pour l'Agence Urbaine*  
+*Développé avec ❤️ par Abderrahmane*  
 *Interface moderne avec Feather Icons*
 "# Inventory-web" 
